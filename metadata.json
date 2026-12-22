@@ -1,0 +1,6 @@
+{
+  "name": "Evently — Tadbirlar rejalashtiruvchisi",
+  "description": "Tug‘ilgan kunlar, uchrashuvlar, bayramlar va muhim tadbirlarni rejalashtirish uchun zamonaviy veb-ilova.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
